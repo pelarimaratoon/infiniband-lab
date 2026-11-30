@@ -1,0 +1,7 @@
+.DS_Store
+.simulator.pid
+.simulator.port
+.simulator.log
+__pycache__/
+*.pyc
+.DS_Store
